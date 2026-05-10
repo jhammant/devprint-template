@@ -2,6 +2,8 @@
 
 This repo customises your card at **devprint.dev/&lt;your-username&gt;**.
 
+> The `devprint.json` in this repo is a real worked example — Devprint's maintainer's actual filled-in card. Fork it, then replace the values with yours.
+
 ## What this repo is
 
 Devprint reads `devprint.json` from this repo and merges its contents into your live card — your tagline, what you're available for, career history, talks, writing, endorsements, links. Public GitHub data does the rest of the work.
