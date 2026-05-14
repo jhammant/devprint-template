@@ -2,9 +2,9 @@
   "$schema": "https://devprint.dev/schema/devprint.json",
 
   "tagline": "Engineering leader · shipping AI tooling in public",
-  "status": "New adventures coming soon",
-  "about": "Twenty years moving between hands-on systems work and large-scale leadership. Most recently AWS UK&I Specialist GM ($4B P&L, 120 direct reports across AI, Compute, Data, Modernisation, Containers, Networking and Hybrid). Before that: Accenture MD running the UK DevOps and Full-Stack practice; senior architect at Goldman Sachs, Deutsche Bank, Credit Suisse, the London Stock Exchange and Standard Chartered. Right now I'm shipping AI tooling in public — devprint, ClaudeHistoryMCP, Turbo1bit, precog, factcheck — while I figure out the next chapter.",
-  "now": "Living in London. Building dev tools for the agent era. Open to interesting conversations.",
+  "status": "Starting something new — announcement soon",
+  "about": "Twenty years moving between hands-on systems work and large-scale leadership. Most recently AWS UK&I Specialist GM ($4B P&L, 120 direct reports across AI, Compute, Data, Modernisation, Containers, Networking and Hybrid). Before that: Accenture MD running the UK DevOps and Full-Stack practice; senior architect at Goldman Sachs, Deutsche Bank, Credit Suisse, the London Stock Exchange and Standard Chartered. Right now I'm shipping AI tooling in public — devprint, ClaudeHistoryMCP, Turbo1bit, precog, factcheck — with the next chapter about to begin.",
+  "now": "Living in London. Building dev tools for the agent era. About to start the next chapter — more on that soon.",
   "ask": "If you're building developer tools, AI infra, or compute-heavy products and you're at a stage where you need someone who can both ship code and run a 500-person org — I'd love to compare notes.",
   "contact": "jon@hammant.io",
 
